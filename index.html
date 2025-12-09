@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link href="https://fonts.googleapis.com/css2?family=Chewy&display=swap" rel="stylesheet">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Picnic Clicker</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+<body>
+  <div class="game-wrapper">
+    <header class="game-header">
+      <h1 id="game-title">Picnic Panic</h1>
+      <p class="game-description">
+        The cockroach crashed your picnic.  
+        Get as many squish-clicks as you can in <strong>30 seconds</strong>!
+      </p>
+    </header>
+    <main class="game-main">
+      <div class="info-row">
+        <div id="score-display">Clicks: 0</div>
+        <div id="time-display">Time: 30.0</div>
+      </div>
+
+      <!-- Countdown from 3 to start the game -->
+      <div id="countdown" class="countdown hidden">3</div>
+
+      <!-- Main button (roachy) -->
+      <button id="click-button" class="game-button">
+        <img
+          src="images/roach_1.png"
+          alt="Cockroach button"
+          class="button-image"
+          id="roach-image"
+        />
+        <span id="button-label" class="button-label">Start</span>
+      </button>
+
+      <!-- Total clicks, try again -->
+      <div id="result" class="result hidden"></div>
+
+      <button id="restart-button" class="restart-button hidden">
+        Try Again
+      </button>
+    </main>
+
+    <footer class="game-footer">
+      <p>Dayanna E Fonte</p>
+    </footer>
+  </div>
+
+  <!-- Background food images -->
+<div class="food-bg">
+  <img src="images/pieB.png" class="food-icon-bg">
+  <img src="images/tray.png" class="food-icon-bg">
+</div>
+
+
+  <!-- Confetti yippieeee -->
+  <div id="confetti-container"></div>
+
+  <script src="script.js"></script>
+
+
+</body>
+</html>
